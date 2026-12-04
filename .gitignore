@@ -1,0 +1,5 @@
+﻿deploy_12_permit_to_portal.py
+__pycache__/
+*.pyc
+*.tmp
+
